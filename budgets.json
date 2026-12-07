@@ -1,0 +1,25 @@
+{
+    "lana | december 2026": {
+        "name": "Lana",
+        "month": "December 2026",
+        "budget": 500.0,
+        "expenses": [
+            {
+                "category": "Food",
+                "amount": 120.0
+            },
+            {
+                "category": "Transport",
+                "amount": 80.0
+            },
+            {
+                "category": "Study",
+                "amount": 50.0
+            },
+            {
+                "category": "Shopping",
+                "amount": 150.0
+            }
+        ]
+    }
+}
