@@ -45,9 +45,6 @@ A small Python app for university students. Set a monthly budget in AED, add exp
 To try the sample record, put `budgets.json` in the same folder as the notebook (in Colab, upload it in the Files panel), then load **Lana** and **December 2026**.
 
 ## Status rules
-1. Below 80% of the budget: On track
-2. 80% to 100%: Close to limit
-3. Over 100%: Over budget
 
 - Below 80% of the budget: **On track**
 - 80% to 100%: **Close to limit**
