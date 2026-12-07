@@ -1,4 +1,3 @@
-# budget-tracker
 # Monthly Budget Tracker
 
 **Course:** DBTE7556 Introduction to Python Programming (CA4 project)
